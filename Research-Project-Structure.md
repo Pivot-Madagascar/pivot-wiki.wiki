@@ -32,10 +32,10 @@ This where the results of your analyses will be saved. We suggest using sub-fold
 
 This folder contains the code used to clean your data, run analyses, and create any figures or tables used in your manuscript. It is  recommended to use a numbering system to organize your code in the order it should be run, i.e. `01_clean-data.R`, `02_analysis.R`, `03_create-figures.R`. If you have many scripts, you may want to use sub-folders to help organize your code further, numbering each script within the sub-folder. 
 
-# manuscript
+## manuscript
 
 This folder contains any files needed for the writing of the manuscript. This may include the manuscript itself, the cover letter, etc. We recommended using a sub-folder for each journal submission, to keep formats and versions better organized.
 
-# README.md
+## README.md
 
 This is the file that contains information about your project. It should include a description, requirements, installation guide, usage, contacts, and license section.
