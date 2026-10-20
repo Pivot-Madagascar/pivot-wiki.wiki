@@ -1,6 +1,10 @@
-We encourage everyone to use github to track and backup their projects. This is to ensure that code stays within Pivot and that code and data can be re-used and built upon internally. This page is intended to a quick guide to the bare minimum of using github for a Pivot project. If you are more familiar with github, you are welcome to use more advanced features such as branches, issue trackers, and merge requests. These instructions assume you are accessing git functions via RStudio, already have a github account, and are starting a new project. 
+<img src="https://imgs.xkcd.com/comics/git_2x.png" width="200" align="left" hspace="15" vspace="5">
+
+We encourage everyone to use github to track and backup their projects. This is to ensure that code stays within Pivot and that code and data can be re-used and built upon internally. This page is intended to a quick guide to the bare minimum of using github for a Pivot project. If you are more familiar with github, you are welcome to use more advanced features such as branches, issue trackers, and merge requests. These instructions assume you are accessing git functions via RStudio, already have a github account, and are starting a new project.
 
 Jenny Bryan's [`happy git with r` course](https://happygitwithr.com/) is an excellent resource to use throughout the process.
+
+<br clear="left">
 
 # Create a new repository
 
@@ -31,7 +35,7 @@ This will copy the repo to your local machine. RStudio should restart and you ca
 
 After you have worked on your project a bit, you will want to back up this work to github, a process that involves a "commit" and "push". This will create a snapshot of your code and data at this time and save it in the cloud, in case you need to come back to it. We recommend doing this anytime you have finished a concrete task (i.e. writing a script, moving raw data to the project, etc.), but at least once a month.
 
-1. Open the `Git` window in RStudio. IT will list all the files with changes. A file with a `?` is a new file, while a file with `M` is modified.
+1. Open the `Git` window in RStudio. It will list all the files with changes. A file with a `?` is a new file, while a file with `M` is modified.
 2. Open the window to Review Changes by clicking on the Checkbox icon.
 3. Check the "Staged" boxes next to the files that you want to include in the backup. Ensure this doesn't include any private data files, such as individual IHOPE data, or `.Rprofile` files. You can also use a `.gitignore` file to make sure these files are not included by default. The template `.gitignore` includes information on how to do this.
 4. Type a commit message in the box to the right. This message should describe the changes that you are saving to github. Some examples are: "clean environmental data", "explore data", "revise linear regression".  Below the first line of the message, you can include more detail about the changes, if you'd like.
