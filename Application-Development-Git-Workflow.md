@@ -156,7 +156,7 @@ Protection is configured in GitHub under **Settings → Rules → Rulesets** (or
 Under **Settings → General → Pull Requests**:
 
 - Allow squash merging: **on**, with the default commit message set to **Pull request title**, so the conventional commit title is what lands on `dev`.
-- Allow merge commits: **on**. Required for the `dev` → `main` release merge.
+- Allow merge commits: **on**. Required for the `dev` → `main` release merge and the `main` → `dev` back-merge.
 - Allow rebase merging: **off**.
 - Automatically delete head branches: **on**.
 
