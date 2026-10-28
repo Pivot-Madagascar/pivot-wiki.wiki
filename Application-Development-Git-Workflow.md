@@ -1,6 +1,6 @@
 ## Overview
 
-All application development follows a trunk-based workflow: short-lived branches come off `dev`, `dev` feeds a heavily protected `main`, and versions are cut automatically by [release-please](https://github.com/googleapis/release-please).
+All application development follows git flow: short-lived branches come off `dev`, `dev` feeds a heavily protected `main`, and versions are cut automatically by [release-please](https://github.com/googleapis/release-please).
 
 | Branch | Purpose | Merges into |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ git pull origin dev
 git checkout -b 123-add-login-page
 ```
 
-Branches are short-lived and delete after merging. Never branch off `main`, and never commit directly to `main` or `dev`.
+Branches are short-lived and delete after merging. Never branch off `main` (except for a hot fix, see below), and never commit directly to `main` or `dev`.
 
 ## Day-to-day development
 
