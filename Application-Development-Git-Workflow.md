@@ -20,7 +20,7 @@ flowchart LR
     F --> G["7. Release<br/>Git tag + GitHub Release"]
 ```
 
-Branches reach `dev` by squash merge. `dev` reaches `main` as a whole through a merge commit, and release-please takes it from there.
+Branches reach `dev` by squash merge. `dev` reaches `main` as a whole through a merge commit, and release-please triggers a release PR. Changes in `main` are back-merged into `dev` with a standard merge after each release PR.
 
 ## Issues
 
@@ -121,6 +121,7 @@ Versions are managed entirely by release-please, which derives each version bump
 3. On the push to `main`, release-please opens or updates a **release pull request** that bumps the version and updates `CHANGELOG.md`.
 4. Review and merge the release pull request. release-please then creates the Git tag and GitHub Release.
 5. Any deployment automation triggered by the release or tag runs from there.
+6. Back-merge the `main` branch into `dev` following each release PR using a standard merge.
 
 **Do not edit version numbers or `CHANGELOG.md` by hand.** release-please owns both.
 
