@@ -14,7 +14,7 @@ project_directory/
 ├─ README.md
 ```
 
-The `project_directory` should correspond to the name of your project repository. It is best to not have spaces in any folder or project names, as these are difficult to read by computers. You can use an underscore (`_`) or hyphen (`-`) to represent a space.
+The `project_directory` should correspond to the name of your project repository. It is best to not have spaces in any folder or project names, as these are difficult to read by computers. You can use an underscore (`_`) or hyphen (`-`) to represent a space. If the project is associated with a larger project or fund, we recommend using a prefix for that project to help organize the repos (for example `smaller-geo-incidence`, `smaller-dynamic`).
 
 ## data
 
