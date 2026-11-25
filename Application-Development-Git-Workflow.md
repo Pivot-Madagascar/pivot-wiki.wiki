@@ -1,26 +1,25 @@
 ## Overview
 
-All application development follows git flow: short-lived branches come off `dev`, `dev` feeds a heavily protected `main`, and versions are cut automatically by [release-please](https://github.com/googleapis/release-please).
+We encourage application development to follow a trunk-based [github flow](https://githubflow.github.io/): short-lived feature branches come off `main`, branches are merged into `main` following strict testing and QA, and versions are cut automatically by [release-please](https://github.com/googleapis/release-please). Note that you must have a testing infrastructure in place for this to work successfully, otherwise it is too easy for a new feature-branch to break something undetected.
 
 | Branch | Purpose | Merges into |
 | --- | --- | --- |
-| `main` | Production. Heavily protected: every commit is releasable and tagged by release-please. Nobody works on it directly. | n/a |
+| `main` w/ release | Production. Versions are tagged by release-please (only approved by admin), but `main` should always be ready to deploy. Nobody works on it directly. | n/a |
 | `dev` | Integration branch. Holds the latest completed work. | `main` (for releases) |
-| `<issue-number>-<description>` | Short-lived branch for a single feature or fix. | `dev` |
+| `<issue-number>-<description>` | Short-lived branch for a single feature or fix. | `main` |
 
-The flow in one line: **issue → branch → pull request → squash merge into `dev` → merge into `main` → release-please release.**
+The flow in one line: **issue → branch → pull request → squash merge into `main` → release-please release.**
 
 ```mermaid
 flowchart LR
     A["1. Issue<br/>Describes the work"] --> B["2. Branch<br/>number-description, from dev"]
     B --> C["3. Pull request<br/>Closes the issue, approval + green CI"]
-    C --> D["4. dev<br/>Squash merge, conventional title"]
-    D --> E["5. main<br/>Merge commit only, heavily protected"]
-    E --> F["6. Release PR<br/>Opened by release-please: version + changelog"]
-    F --> G["7. Release<br/>Git tag + GitHub Release"]
+    C --> D["4. main<br/>Squash merge, conventional title"]
+    E --> F["5. Release PR<br/>Opened by release-please: version + changelog"]
+    F --> G["6. Release<br/>Git tag + GitHub Release"]
 ```
 
-Branches reach `dev` by squash merge. `dev` reaches `main` as a whole through a merge commit, and release-please triggers a release PR. Changes in `main` are back-merged into `dev` with a standard merge after each release PR.
+Branches reach `main` by squash merge and release-please triggers a release PR. 
 
 ## Issues
 
